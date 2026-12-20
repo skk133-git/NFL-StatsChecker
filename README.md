@@ -59,7 +59,7 @@ nfl-stat-explorer/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/nfl-stat-explorer.git
+git clone https://github.com/skk133-git/nfl-stat-explorer.git
 cd nfl-stat-explorer
 ```
 
@@ -71,7 +71,7 @@ FOOTBALL IQ uses PostgreSQL through Docker. You do not need to install PostgreSQ
 - Docker Desktop
 - Python 3.10+
 - Node.js and npm
-- Groq API key
+- Groq API key(add it to .env)
 
 ### Start the Database
 
