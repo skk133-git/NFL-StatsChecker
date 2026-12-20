@@ -1,0 +1,19 @@
+
+services:
+  db:
+    image: postgres:19
+    container_name: football-iq-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: nfl_stats
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: football_local_password
+    ports:
+      - "5433:5432"
+    volumes:
+      - football_data:/var/lib/postgresql
+      - ./database/nfl_stats.dump:/docker-entrypoint-initdb.d/nfl_stats.dump:ro
+      - ./database/restore.sh:/docker-entrypoint-initdb.d/restore.sh:ro
+
+volumes:
+  football_data:

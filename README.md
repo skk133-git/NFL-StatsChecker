@@ -63,12 +63,22 @@ git clone https://github.com/YOUR_USERNAME/nfl-stat-explorer.git
 cd nfl-stat-explorer
 ```
 
-### 2. Set Up the Database
+## Database Setup
+
+FOOTBALL IQ uses PostgreSQL through Docker. You do not need to install PostgreSQL separately.
+
+### Requirements
+- Docker Desktop
+- Python 3.10+
+- Node.js and npm
+- Groq API key
+
+### Start the Database
+
+From the project root:
 
 ```bash
-createdb nfl_stats
-pg_restore -d nfl_stats database/nfl_stats.dump
-```
+docker compose up -d
 
 ### 3. Configure the Backend
 
